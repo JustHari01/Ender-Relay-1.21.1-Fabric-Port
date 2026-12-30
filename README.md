@@ -12,7 +12,7 @@ Java 21, Fabric Loader 0.16.14 or newer and Fabric API on both sides. Build with
 
 Ported compass data, custom crafting, block interaction, advancements and block storage to 1.21.1. Unchanged link states no longer trigger repeated block updates. A pending compass return now survives a restart after the lodestone breaks.
 
-Dedicated server checks verified compass insertion, crystal loading and consumption, arrival by the lodestone, advancement and persistence of the pending return flag. A test bot logged a packet decoding warning. Client visuals, audio playback, crafting and explosions were not tested.
+Dedicated server checks verified compass insertion, crystal loading and consumption, arrival by the lodestone, advancement and persistence of the pending return flag. A test bot logged a packet decoding warning. A vanilla Crafter produced an unbound relay with an empty center and preserved the target coordinates with an End lodestone compass. It rejected regular compasses and Overworld lodestone compasses. A charged relay exploded when activated in the Overworld. Client visuals and audio playback remain untested.
 
 Based on [Ender Relay by CrownSheep](https://github.com/CrownSheep/Ender-Relay-Multiloader/tree/4e28ff38f124cf632e091fd936d64b9fb813aa48/versions/1.20.1). MIT as declared in fabric.mod.json and the original CurseForge listing. The standard MIT notice is provided in LICENSE. The port icon uses the charged block textures.
 
