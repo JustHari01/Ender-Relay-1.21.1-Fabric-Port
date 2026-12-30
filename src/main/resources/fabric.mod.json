@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "ender_relay",
+  "version": "${version}",
+  "name": "Ender Relay (Unofficial Port)",
+  "description": "Travel between End islands using a lodestone compass and an End Crystal.",
+  "license": "MIT",
+  "entrypoints": {
+    "main": [
+      "dev.crownsheep.ender_relay.EnderRelayFabric"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "authors": [
+    "CrownSheep"
+  ],
+  "contributors": [
+    "JustHari01"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/Ender-Relay-1.21.1-Fabric-Port"
+  },
+  "accessWidener": "ender_relay.accesswidener",
+  "icon": "icon.png"
+}
